@@ -1,0 +1,1 @@
+<Relationship Id="rId{{RID}}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="../media/{{FILE}}"/>

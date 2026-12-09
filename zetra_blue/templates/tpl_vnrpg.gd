@@ -1,0 +1,15 @@
+@tool
+extends "res://addons/zetra_blue/templates/tpl_base.gd"
+## VN + RPG (your tools) template. Source: templates/files/vnrpg/main.gd.tpl
+
+
+func _def() -> Dictionary:
+	return {
+		"id": "tpl_vnrpg", "title": "VN + RPG (your tools)", "icon": "PackedScene", "preview": "chain",
+		"folder": "res://templates/vnrpg", "root_type": "Node2D",
+		"blurb": "An RPG that pulls in your own work: a LogoCraft startup intro, Visual Novel Builder cutscenes when you talk to villagers, SoundCraft music and a PaintCraft hero picture. Every piece is optional: whatever file does not exist yet is skipped, so it plays now and gets richer as you make assets.",
+		"options": [{"key": "TITLE", "label": "Game title", "type": "string", "default": "My Story RPG"}, {"key": "HERO", "label": "Hero name", "type": "string", "default": "Hero"}, {"key": "HP", "label": "Starting HP", "type": "int", "default": 30, "min": 5, "max": 999}, {"key": "ATTACK", "label": "Starting attack", "type": "int", "default": 6, "min": 1, "max": 99}, {"key": "SPEED", "label": "Walk speed (tiles/s)", "type": "float", "default": 5.0, "min": 1, "max": 15, "step": 0.5}, {"key": "STORY", "label": "VN Builder story file", "type": "string", "default": "res://vn/story.json"}, {"key": "SCENE_A", "label": "Elder starts VN scene (id, empty = start)", "type": "string", "default": ""}, {"key": "SCENE_B", "label": "Traveler starts VN scene (id, empty = start)", "type": "string", "default": ""}, {"key": "INTRO", "label": "LogoCraft intro scene", "type": "string", "default": "res://logocraft/intro.tscn"}, {"key": "MUSIC", "label": "Music file", "type": "string", "default": "res://soundcraft/rendered/song.wav"}, {"key": "HERO_TEX", "label": "Hero picture (PNG)", "type": "string", "default": "res://paintcraft/hero.png"}],
+		"files": [["vnrpg/main.gd.tpl", "main.gd"]],
+		"export_exclude": "addons/terrain_3d/*,addons/zetra_red/*,addons/zetra_green/*,addons/zetra_white/*,addons/zetra_gray/*,addons/zetra_black/*,addons/zetra_purple/*,addons/zetra_army/*,addons/zetra_blue/craft/*,addons/zetra_blue/sound/*,addons/zetra_blue/paintcraft/*,addons/zetra_blue/dotcraft/*,addons/zetra_blue/studio/*,addons/zetra_blue/godoban/*,addons/zetra_blue/blecraft/*,addons/zetra_blue/anticraft/*,addons/zetra_blue/avatarc/*,addons/zetra_blue/avatar_importer/*,addons/zetra_blue/logocraft/*,addons/zetra_blue/vrc_bridge/*,addons/zetra_blue/vrcfury/*,addons/zetra_blue/gogo_loco/*,addons/zetra_blue/dynamic_bones/*,addons/zetra_blue/polygon_shaders/*,addons/zetra_blue/sps/*,addons/zetra_blue/xr/*,addons/zetra_blue/fbx_support/*,addons/zetra_blue/diagnostics/*,addons/zetra_blue/animator/*,addons/zetra_blue/textures/*,addons/zetra_blue/docs/*,addons/zetra_blue/templates/*",
+		"notes": "Intro: in LogoCraft press 'Build scene', then 'Set as game startup' AFTER you made this template your main scene, so the intro loads this game afterwards.\nStory: build it in the VN Builder (Save), then press Create here. Scene ids are the ones in your story.\nExports include the VN player only; other Zetra tools are left out.",
+	}

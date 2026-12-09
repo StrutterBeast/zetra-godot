@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://addons/terrain_3d/simple_sky_terrain/terrain_3d_sky.gd" id="1_sky"]
+[ext_resource type="Script" path="res://addons/terrain_3d/simple_sky_terrain/scripts/camera_controller.gd" id="2_cam"]
+[ext_resource type="Script" path="res://addons/terrain_3d/simple_sky_terrain/scripts/tuning_gui.gd" id="3_gui"]
+
+[node name="Terrain3DSkyDemo" type="Node3D"]
+
+[node name="Terrain3D" type="Terrain3D" parent="."]
+script = ExtResource("1_sky")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.906308, -0.422618, 0, 0.422618, 0.906308, 0, 150, 0)
+current = true
+far = 100000.0
+script = ExtResource("2_cam")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="TuningGUI" type="Control" parent="CanvasLayer"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("3_gui")

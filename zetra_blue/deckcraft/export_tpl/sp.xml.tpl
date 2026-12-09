@@ -1,0 +1,1 @@
+<p:sp><p:nvSpPr><p:cNvPr id="{{ID}}" name="{{NAME}}"/><p:cNvSpPr{{TXBOX}}/><p:nvPr/></p:nvSpPr><p:spPr><a:xfrm><a:off x="{{X}}" y="{{Y}}"/><a:ext cx="{{W}}" cy="{{H}}"/></a:xfrm><a:prstGeom prst="{{GEOM}}"><a:avLst/></a:prstGeom>{{FILL}}</p:spPr><p:txBody><a:bodyPr wrap="square" anchor="{{ANCHOR}}"><a:noAutofit/></a:bodyPr><a:lstStyle/>{{PARAS}}</p:txBody></p:sp>

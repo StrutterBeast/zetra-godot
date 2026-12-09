@@ -1,0 +1,1 @@
+<Override PartName="/ppt/slides/slide{{N}}.xml" ContentType="application/vnd.openxmlformats-officedocument.presentationml.slide+xml"/>

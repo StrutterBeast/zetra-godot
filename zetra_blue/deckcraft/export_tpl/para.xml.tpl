@@ -1,0 +1,1 @@
+<a:p><a:pPr algn="{{ALGN}}"/>{{RUN}}</a:p>

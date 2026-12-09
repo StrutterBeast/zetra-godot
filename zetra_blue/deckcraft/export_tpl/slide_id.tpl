@@ -1,0 +1,1 @@
+<p:sldId id="{{ID}}" r:id="rId{{RID}}"/>

@@ -1,0 +1,1 @@
+<a:r><a:rPr lang="en-US" sz="{{SZ}}" b="{{B}}" i="{{I}}" u="{{U}}" dirty="0"><a:solidFill><a:srgbClr val="{{COLOR}}"/></a:solidFill></a:rPr><a:t>{{TEXT}}</a:t></a:r>
