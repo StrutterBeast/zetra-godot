@@ -12,6 +12,8 @@ Welcome to Zetra! Your all-in-one plugin suite for Godot. Zetra seamlessly bridg
 
 For a complete breakdown of the included editor tabs, avatar utilities, installation steps, and legal disclaimers, please visit the official website.
 
+<img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/24362102-2502-420d-833f-a95fb1469193" />
+
 ================================================================================
 
 PROJECT PHILOSOPHY & FAQ
