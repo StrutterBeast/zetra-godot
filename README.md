@@ -22,8 +22,22 @@ you can think of this as your 3D painter for textures which is paintcraft.
 <img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/1187217b-7668-4da0-819e-c3a015f9e1c5" />
 vectorcraft is the ability to make your own logos or vector related stuff
 <img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/6b699508-f713-4e4e-b44e-88f88f5d427f" />
-
-
+filmcraft allows you to make edit videos or make films and it comes with some assets preloaded.
+<img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/2ee91cbd-592c-4fd9-a89f-e04257914357" />
+soundcraft is your music editor think of something like make music but for right now it is still being worked on.
+<img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/59599c0b-a0da-45cb-9532-ef227ff9efbf" />
+effectscraft allows you to make custom effects animations a video file format.
+<img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/4c81c92a-7b2e-4370-b948-d8f76b97f4d3" />
+lightingcraft allows you to adjust the lighting to any form of image with sliders.
+<img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/20a18e8b-0337-48ec-bd23-3cc26be1c044" />
+this allows you to make custom PDFs which is PDFcrafts.
+<img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/2ebabbaa-fbb3-4f0c-9167-16800871e1db" />
+dotcraft is the one in charge of spreadsheets.
+<img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/9d8412ec-d550-4a35-8100-1ebf62330c1f" />
+dazcraft is in charge of your Word.
+<img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/095a1111-9e44-4e2d-8f43-64fe10f66a0f" />
+dockcraft is in charge of your slideshows.
+<img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/733553e8-cbb4-46d1-a2b4-a9849a95d21d" />
 
 ================================================================================
 
