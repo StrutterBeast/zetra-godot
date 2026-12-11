@@ -199,7 +199,13 @@ This is an update on my new stance on how I see everything. Terms of service, us
 
 ================================================================================
 
-just to let you know if you use AI to generate actual images and code your asshole and the point of this tool was to basically be a way you don't use AI generated stuff or al slop or slop or attentive asset flips and the whole point is to teach someone how to use tools not abuse it. not generated but learn through classes. I'm already creating an AI that allows you to research actual artists or learned from their classes plugged in with being able to pay for a class that teaches you everything that the artist records with a Zetta plugin format and it will disable the idea of using AI generated content and if you somehow use generated content please understand you violate my EULA and you will actively be sued.
+This tool is built to empower creators to learn real skills rather than rely on AI-generated content or low-effort asset flips. Our goal is to help you master your craft through hands-on education, not shortcuts.
+To support human creators, we are developing a built-in discovery and learning system using the Zetra plugin format. It connects you directly with real artists, allowing you to research their work and purchase recorded classes where they teach their full process step by step.
+Accordingly, this platform prohibits the use of AI-generated images, code, or assets. Any unauthorized use of generative AI within this ecosystem is a direct violation of our End User License Agreement (EULA) and will result in license revocation and legal enforcement.
+
+Prohibition of AI-Generated Content
+This Software and its associated plugin ecosystem (including the Zetra plugin format) are strictly intended for human-authored creation, education, and skill development. Users are expressly prohibited from utilizing generative artificial intelligence to produce, import, or distribute images, code, or other assets within this Software.
+The Software is designed to facilitate direct learning from verified human artists and educators. Any bypass of platform safeguards or unauthorized inclusion of AI-generated material constitutes a material breach of this End User License Agreement (EULA). Upon any such violation, the Licensor reserves the right to immediately terminate your license and pursue all available legal remedies.
 <img width="1200" height="630" alt="image" src="https://github.com/user-attachments/assets/e1f6624c-7151-4342-8392-df3fc77a0d64" />
 
 
