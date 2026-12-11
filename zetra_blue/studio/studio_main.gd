@@ -347,8 +347,8 @@ func _arrange_bar() -> void:
 func _arrange_menus() -> void:
 	var placed := {}
 	for id in _buttons.keys():
-		var b := _buttons[id] as Button
-		if b.get_parent() == _bar:
+		var b := _btn(String(id))
+		if b != null and b.get_parent() == _bar:
 			_bar.remove_child(b)
 	for m in (_cfg.get("menus", []) as Array):
 		var members: Array = []
@@ -420,7 +420,7 @@ func _picker_item(id: String, accent: Color) -> Dictionary:
 		if sub.length() > 90:
 			sub = sub.substr(0, sub.rfind(" ", 90)).rstrip(".,; ") + "…"
 	var item := {"id": id, "name": ed._get_title(), "sub": sub, "color": accent}
-	var icon: Texture2D = (_buttons[id] as Button).icon
+	var icon: Texture2D = _btn(id).icon if _btn(id) != null else null
 	if icon != null:
 		item["icon"] = icon
 	return item
@@ -438,7 +438,7 @@ func _add_menu(title: String, ids: Array, picker: bool = false) -> void:
 	for i in ids.size():
 		var id := String(ids[i])
 		pm.add_radio_check_item((_editors[id] as EditorBase)._get_title(), i)
-		var icon: Texture2D = (_buttons[id] as Button).icon
+		var icon: Texture2D = _btn(id).icon if _btn(id) != null else null
 		if icon != null:
 			pm.set_item_icon(i, icon)
 	pm.id_pressed.connect(func(index: int): open_editor(String(ids[index])))
@@ -557,7 +557,9 @@ func open_editor(id: String, extra = null) -> void:
 	_current = _editors[id]
 	_active_id = id
 	_current.show()
-	(_buttons[id] as Button).set_pressed_no_signal(true)
+	var _cur_btn := _btn(id)
+	if _cur_btn != null:
+		_cur_btn.set_pressed_no_signal(true)
 	_refresh_menus(id)
 	_current._open(extra)
 
@@ -596,15 +598,31 @@ func save_all() -> void:
 
 func _exit_tree() -> void:
 	ZBEmbed.release(self)
-	# In the menu-bar layout the tool buttons are not in the tree; free them so they do not leak.
-	for id in _buttons:
-		var b := _buttons[id] as Button
-		if is_instance_valid(b) and b.get_parent() == null:
-			b.free()
+	# Do NOT free the tool buttons here: _exit_tree also runs when the tab is only re-parented or the
+	# editor re-orders its main screens, and the buttons are used again afterwards (open_editor).
+	# They are freed in NOTIFICATION_PREDELETE below instead.
 	var reg := _get_registry()
 	for id in _editors:
 		if reg.get(id) == self:
 			reg.erase(id)
+
+
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_PREDELETE:
+		# In the menu-bar layout the tool buttons are not in the tree; free them so they do not leak.
+		for id in _buttons:
+			var b = _buttons[id]
+			if is_instance_valid(b) and (b as Node).get_parent() == null:
+				(b as Node).free()
+		_buttons.clear()
+
+
+## The tool button for an editor id, or null if it is gone (never cast a freed object).
+func _btn(id: String) -> Button:
+	var b = _buttons.get(id)
+	if b != null and is_instance_valid(b):
+		return b as Button
+	return null
 
 
 static func _get_registry() -> Dictionary:

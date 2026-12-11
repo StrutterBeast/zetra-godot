@@ -1,4 +1,4 @@
-# Zetra Blue v2.2.1 (Godot 4.7.2 only)
+# Zetra Blue v2.2.1 (Godot 4.7.2 and newer)
 
 One plugin that bundles VRChat-style avatar tools and a visual novel builder. Enable **Zetra Blue** once in
 Project > Project Settings > Plugins; everything below comes with it.
@@ -39,7 +39,7 @@ Install: copy `addons/zetra_blue` and the five colour folders (`zetra_red`, `zet
 
 Notes
 - Polygon Shaders is the newer 1.2.0 version (with Poiyomi); the older copy inside the VRC Bridge bundle was dropped.
-- Targets Godot 4.7.2 only (no other version is supported; see studio/compat.gd). It was last run headless on Godot 4.4.1, before this retarget, and has not been run on 4.7.2 yet. The older modules have not been exercised by hand yet; expect to fix small things.
+- Built on Godot 4.7.2; runs on 4.7.2 and newer (4.8+) with no warning, older versions get one (see studio/compat.gd). It was last run headless on Godot 4.4.1, before this retarget, and has not been run on 4.7.2 yet. The older modules have not been exercised by hand yet; expect to fix small things.
 - Related community plugins (not bundled): Unidot Importer by V-Sekai (full .unitypackage import), FBX Batch Importer by Tydorius.
 
 v1.3: bug fixes (wrong Gogo Loco link, VRCFury blendshape toggles hiding their mesh, spring-bone tip length), PhysBone ranks in the validator, license review (docs/THIRD_PARTY.md).
