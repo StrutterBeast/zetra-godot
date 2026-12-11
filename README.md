@@ -16,10 +16,13 @@ For a complete breakdown of the included editor tabs, avatar utilities, installa
 
 blecraft this is blunder.
 <img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/24362102-2502-420d-833f-a95fb1469193" />
-photocraft is your editor for Godot.
+photocraft is your editor for Godot that allows you to edit photos and make or edit GIFs or use custom text or custom font or use custom brushes.
 <img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/8bb5b0a9-8e50-4223-a00a-d965a67ed0c0" />
-you can think of this as your 3D painter for textures which is paintercraft.
+you can think of this as your 3D painter for textures which is paintcraft.
 <img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/1187217b-7668-4da0-819e-c3a015f9e1c5" />
+vectorcraft is the ability to make your own logos or vector related stuff
+<img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/6b699508-f713-4e4e-b44e-88f88f5d427f" />
+
 
 
 ================================================================================
