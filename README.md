@@ -14,7 +14,7 @@ Welcome to Zetra! Your all-in-one plugin suite for Godot. Zetra seamlessly bridg
 
 For a complete breakdown of the included editor tabs, avatar utilities, installation steps, and legal disclaimers, please visit the official website.
 
-blecraft this is blunder.
+blecraft this is blunder and is still being worked on.
 <img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/24362102-2502-420d-833f-a95fb1469193" />
 photocraft is your editor for Godot that allows you to edit photos and make or edit GIFs or use custom text or custom font or use custom brushes.
 <img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/8bb5b0a9-8e50-4223-a00a-d965a67ed0c0" />
@@ -36,7 +36,7 @@ dotcraft is the one in charge of spreadsheets.
 <img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/9d8412ec-d550-4a35-8100-1ebf62330c1f" />
 dazcraft is in charge of your Word.
 <img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/095a1111-9e44-4e2d-8f43-64fe10f66a0f" />
-dockcraft is in charge of your slideshows.
+dockcraft is in charge of your slideshows and is still being worked on.
 <img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/733553e8-cbb4-46d1-a2b4-a9849a95d21d" />
 
 ================================================================================
