@@ -14,6 +14,15 @@ Welcome to Zetra! Your all-in-one plugin suite for Godot. Zetra seamlessly bridg
 
 For a complete breakdown of the included editor tabs, avatar utilities, installation steps, and legal disclaimers, please visit the official website.
 
+
+### Creative Philosophy & Inspirations
+
+Zetra is shaped by three core principles drawn from pioneers across interactive media and game development *(referenced strictly as creative inspiration, with no affiliation or endorsement)*:
+
+* Service Over Paywalls (Inspired by Valve & Gabe Newell): Great software beats piracy and friction by offering a faster, cleaner, subscription-free experience right out of the box—never by locking creators behind corporate paywalls.
+* Programmer Craft & Joyful Accessibility (Inspired by Satoru Iwata): True to the spirit of building lean, rock-solid technology with the heart of a developer, Zetra prioritizes tight performance (2 GB on-demand memory discipline), intuitive workflows, and tools that feel good to create with.
+* Uncompromising Cross-Media Vision (Inspired by Hideo Kojima): Great worlds blend visual art, cinema, sound, and interactive design seamlessly. Unifying 3D, 2D, audio, film, and writing tools into one offline-first workspace gives independent creators total artistic freedom without studio gatekeeping.
+
 blecraft this is blunder and is still being worked on.
 <img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/24362102-2502-420d-833f-a95fb1469193" />
 photocraft is your editor for Godot that allows you to edit or make photos and make or edit GIFs or use custom text or custom font or use custom brushes.
