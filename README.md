@@ -1,9 +1,12 @@
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/11b18b5a-d861-4701-94cc-f9d9d3fb5055" />
 
 # zetra-godot
+================================================================================
+
 Welcome to Zetra! Your all-in-one plugin suite for Godot. Zetra seamlessly bridges your design workflow into the engine, helping you create stunning, smooth UI interfaces with absolute ease. Think of it as a cozy toolkit built to make your game look gorgeous without the stress. Let's create something beautiful together! 
 
 # Zetra Blue for Godot
+================================================================================
 
 **An all-in-one Godot 4.7.2 to 4.8.0 plugin featuring avatar tools, a visual novel builder, and built-in editors for photos, vectors, video, documents, and spreadsheets and more**
 
@@ -14,14 +17,18 @@ Welcome to Zetra! Your all-in-one plugin suite for Godot. Zetra seamlessly bridg
 
 For a complete breakdown of the included editor tabs, avatar utilities, installation steps, and legal disclaimers, please visit the official website.
 
+================================================================================
 
 ### Creative Philosophy & Inspirations
+================================================================================
 
 Zetra is shaped by three core principles drawn from pioneers across interactive media and game development *(referenced strictly as creative inspiration, with no affiliation or endorsement)*:
 
 * Service Over Paywalls (Inspired by Valve & Gabe Newell): Great software beats piracy and friction by offering a faster, cleaner, subscription-free experience right out of the box—never by locking creators behind corporate paywalls.
 * Programmer Craft & Joyful Accessibility (Inspired by Satoru Iwata): True to the spirit of building lean, rock-solid technology with the heart of a developer, Zetra prioritizes tight performance (2 GB on-demand memory discipline), intuitive workflows, and tools that feel good to create with.
 * Uncompromising Cross-Media Vision (Inspired by Hideo Kojima): Great worlds blend visual art, cinema, sound, and interactive design seamlessly. Unifying 3D, 2D, audio, film, and writing tools into one offline-first workspace gives independent creators total artistic freedom without studio gatekeeping.
+
+================================================================================
 
 blecraft this is blunder and is still being worked on.
 <img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/24362102-2502-420d-833f-a95fb1469193" />
