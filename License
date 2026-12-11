@@ -9,22 +9,24 @@ You may use the software free of charge if you are an individual, a hobbyist, a 
 3. Large Organizations
 A "Large Organization" is any company, group or body that, together with the companies it controls or is controlled by, had more than [900,000,000] in yearly revenue or funding, or has more than [100] people working for it, in its last financial year. A Large Organization does not get this licence. It needs a separate written agreement with us before it installs, uses, hosts, resells, builds on or embeds the software. A person may not use the software on behalf of a Large Organization, including as a contractor, without that agreement. Splitting a company into pieces to stay under the threshold does not count.
 
+
 4. What you may do
-- Use the software on your own devices to make your own work.
-- Keep copies for backup.
-- Change the plain scripts for your own use, if they are provided as source. Your changes are still covered by this EULA.
-- Use human-created classes and instructional tools. You may research artists, purchase paid classes in the Zetra plugin format, and use the built-in instructional AI to guide you through those lessons. All classes are created by human artists; the instructional AI acts strictly as a tutor and does not copy, trace, scrape, or replicate the artist's artwork, lines, or intellectual property.
-- Ship what the software makes. Games, templates, shaders, exports and the small runtime files the tools copy into your project (for example VNPlayer, DynamicBone, VTuberTracker, AntiCraft and the game templates) may be distributed inside your own projects, free of charge, including in commercial projects. Keep any copyright and licence notices that come with those files, for example in your credits or a licence file. Do not distribute them on their own, in a pack, or as an asset or tool for others to build with (see section 5). A Large Organization needs the written agreement in section 3 first.
+• Use the software on your own devices to make your own work.
+• Keep copies for backup.
+• Mod and customize for personal or community use. Change the plain scripts for your own use, if they are provided as source, or inspect and mod the software to build personal extensions, compatibility patches, or learning tools—provided you are an individual, hobbyist, or small creator (not a Large Organization), you do not use generative AI, and you do not redistribute the core software on its own. Your changes are still covered by this EULA.
+• Use human-created classes and instructional tools. You may research artists, purchase paid classes in the Zetra plugin format, and use the built-in instructional AI to guide you through those lessons. All classes are created by human artists; the instructional AI acts strictly as a tutor and does not copy, trace, scrape, or replicate the artist's artwork, lines, or intellectual property.
+• Ship what the software makes. Games, templates, shaders, exports and the small runtime files the tools copy into your project (for example VNPlayer, DynamicBone, VTuberTracker, AntiCraft and the game templates) may be distributed inside your own projects, free of charge, including in commercial projects. Keep any copyright and licence notices that come with those files, for example in your credits or a licence file. Do not distribute them on their own, in a pack, or as an asset or tool for others to build with (see section 5). A Large Organization needs the written agreement in section 3 first.
 
 5. What you may not do
-- Use generative AI to create content. The software and the Zetra plugin ecosystem are strictly for human-authored work and education. You may not use generative AI to produce, import, or distribute images, code, or assets within the software, nor bypass safeguards designed to prevent AI-generated content or low-effort asset flips.
-- Sell, rent, lend, sub-license, host or share the software or any part of it on its own, or put it in a pack, asset store or service, without our written permission. (Section 4 covers what you ship inside your own projects.)
-- Scrape, crawl or bulk-copy the software, its documents or its data, by hand or by machine, from any device, including an iPhone.
-- Reverse engineer, decompile or take apart anything not provided as plain source, or copy its way of working through a clean-room or "clean engineering" process.
-- Use it, its outputs or its documents to build, train or test a competing product or AI model.
-- Remove or hide our name, notices or this EULA.
-- Use it to make content the Policies forbid.
-- Share a template pack or other file made to harm people's computers or data.
+• Use generative AI to create content. The software and the Zetra plugin ecosystem are strictly for human-authored work and education. You may not use generative AI to produce, import, or distribute images, code, or assets within the software, nor bypass safeguards designed to prevent AI-generated content or low-effort asset flips.
+• Sell, rent, lend, sub-license, host or share the software or any part of it on its own, or put it in a pack, asset store or service, without our written permission. (Section 4 covers what you ship inside your own projects.)
+• Scrape, crawl or bulk-copy the software, its documents or its data, by hand or by machine, from any device, including an iPhone, for commercial extraction, data harvesting, or AI training.
+• Corporate or commercial reverse engineering. Reverse engineer, decompile, or take apart anything not provided as plain source, or copy its way of working through a clean-room or "clean engineering" process, for commercial gain, on behalf of a Large Organization, or to build a competing product. (Individual hobbyist modding and interoperability inspection by non-commercial users are permitted under Section 4.)
+• Use it, its outputs or its documents to build, train or test a competing product or AI model.
+• Remove or hide our name, notices or this EULA.
+• Use it to make content the Policies forbid.
+• Share a template pack or other file made to harm people's computers or data.
+
 This applies as far as the law allows. A right the law gives you and that cannot be waived stays yours.
 
 6. Your content and artist classes
@@ -34,7 +36,7 @@ You keep ownership of everything you make. Human artists and educators keep full
 Zetra Blue can read and convert files from other programs (for example .unitypackage, .fbx, .psd, .kra, .docx, shaders and avatars). You may only convert or import files you have the right to use. Converting a file does not give you any rights to it and does not change the licence it came with (for example a store licence, an avatar licence or a paid shader licence). Those licences still apply to the result.
 
 8. Third-party parts and services
-Parts made by others stay under their own licences (see THIRD_PARTY.md). Nothing in this EULA changes those licences. Some tools can start other programs you installed yourself (such as ffmpeg, Blender, Python or tpm2-tools) or contact services you choose to use (such as the Claude API with your own key in AntiCraft Chat). Those programs and services are not ours. Their terms, prices and privacy rules apply, and you are responsible for your own accounts and keys with them.
+Parts made by others stay under their own licences (see THIRD_PARTY.md). Nothing in this EULA changes those licences or restricts your rights to use, modify, or interoperate with third-party tools you own or install yourself. Some tools can start other programs you installed yourself (such as ffmpeg, Blender, Python or tpm2-tools) or contact services you choose to use (such as the Claude API with your own key in AntiCraft Chat). Those programs and services are not ours—they run under your own control and on your own terms, and we do not monitor, control, or claim rights over how you connect your own local tools, provided you do not use them to generate AI assets or code inside Zetra. Their terms, prices and privacy rules apply, and you are responsible for your own accounts and keys with them.
 
 9. Not affiliated
 Zetra is not affiliated with, endorsed by or sponsored by Microsoft, Google, Adobe, Unity, VRChat, Poiyomi, the Blender Foundation, the Krita project, OpenSeeFace, Valve or any other company or product named in the software or its documents. Their names are used only to say which formats or ideas a tool relates to. All trademarks belong to their owners.
