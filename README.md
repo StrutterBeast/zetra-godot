@@ -198,16 +198,30 @@ box.
 This is an update on my new stance on how I see everything. Terms of service, user, license agreement, and Policies will be updated to this.
 
 ================================================================================
-
+Community & README Statement
+================================================================================
 This tool is built to empower creators to learn real skills rather than rely on AI-generated content or low-effort asset flips. Our goal is to help you master your craft through hands-on education, not shortcuts.
-To support human creators, we are developing a built-in discovery and learning system using the Zetra plugin format. It connects you directly with real artists, allowing you to research their work and purchase recorded classes where they teach their full process step by step.
-Accordingly, this platform prohibits the use of AI-generated images, code, or assets. Any unauthorized use of generative AI within this ecosystem is a direct violation of our End User License Agreement (EULA) and will result in license revocation and legal enforcement.
 
-Prohibition of AI-Generated Content
+To support human creators, we are developing a built-in discovery and learning system using the Zetra plugin format. Real artists record and design their own classes, and an integrated teaching AI guides you through their lessons step by step. This assistant acts strictly as an instructional tutor—it never copies, scrapes, or replicates the artist's lines or artwork, ensuring the creator's work remains entirely their own.
+
+Accordingly, this platform prohibits the use of generative AI to produce images, code, or assets. Any unauthorized use of generative AI within this ecosystem is a direct violation of our End User License Agreement (EULA) and will result in license revocation and legal enforcement.
+
+================================================================================
+Formal EULA / Terms of Service Clause
+================================================================================
+
+Prohibition of AI-Generated Content & Scope of Instructional AI
+
 This Software and its associated plugin ecosystem (including the Zetra plugin format) are strictly intended for human-authored creation, education, and skill development. Users are expressly prohibited from utilizing generative artificial intelligence to produce, import, or distribute images, code, or other assets within this Software.
-The Software is designed to facilitate direct learning from verified human artists and educators. Any bypass of platform safeguards or unauthorized inclusion of AI-generated material constitutes a material breach of this End User License Agreement (EULA). Upon any such violation, the Licensor reserves the right to immediately terminate your license and pursue all available legal remedies.
-<img width="1200" height="630" alt="image" src="https://github.com/user-attachments/assets/e1f6624c-7151-4342-8392-df3fc77a0d64" />
 
+The Software features an integrated instructional AI designed solely to guide users through paid, human-created courses. All course curricula and recordings are authored by independent human artists. The instructional AI operates strictly as a pedagogical guide and does not copy, trace, scrape, or reproduce the artist's underlying artwork, linework, or intellectual property.
+
+Any bypass of platform safeguards or unauthorized inclusion of AI-generated material constitutes a material breach of this End User License Agreement (EULA). Upon any such violation, the Licensor reserves the right to immediately terminate your license and pursue all available legal remedies.
+
+
+================================================================================
+
+<img width="1200" height="630" alt="image" src="https://github.com/user-attachments/assets/e1f6624c-7151-4342-8392-df3fc77a0d64" />
 
 ================================================================================
 
