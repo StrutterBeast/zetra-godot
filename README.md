@@ -198,6 +198,7 @@ box.
 This is an update on my new stance on how I see everything. Terms of service, user, license agreement, and Policies will be updated to this.
 
 ================================================================================
+
 Community & README Statement
 ================================================================================
 This tool is built to empower creators to learn real skills rather than rely on AI-generated content or low-effort asset flips. Our goal is to help you master your craft through hands-on education, not shortcuts.
@@ -207,6 +208,7 @@ To support human creators, we are developing a built-in discovery and learning s
 Accordingly, this platform prohibits the use of generative AI to produce images, code, or assets. Any unauthorized use of generative AI within this ecosystem is a direct violation of our End User License Agreement (EULA) and will result in license revocation and legal enforcement.
 
 ================================================================================
+
 Formal EULA / Terms of Service Clause
 ================================================================================
 
