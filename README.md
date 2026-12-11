@@ -225,6 +225,7 @@ This is an update on my new stance on how I see everything. Terms of service, us
 ### Community & README Statement
 
 ================================================================================
+
 This tool is built to empower creators to learn real skills rather than rely on AI-generated content or low-effort asset flips. Our goal is to help you master your craft through hands-on education, not shortcuts.
 
 To support human creators, we are developing a built-in discovery and learning system using the Zetra plugin format. Real artists record and design their own classes, and an integrated teaching AI guides you through their lessons step by step. This assistant acts strictly as an instructional tutor—it never copies, scrapes, or replicates the artist's lines or artwork, ensuring the creator's work remains entirely their own.
