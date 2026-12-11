@@ -3,9 +3,9 @@ Welcome to Zetra! Your all-in-one plugin suite for Godot. Zetra seamlessly bridg
 
 # Zetra Blue for Godot
 
-**An all-in-one Godot 4.7.2 plugin featuring avatar tools, a visual novel builder, and built-in editors for photos, vectors, video, documents, and spreadsheets and more**
+**An all-in-one Godot 4.7.2 to 4.8.0 plugin featuring avatar tools, a visual novel builder, and built-in editors for photos, vectors, video, documents, and spreadsheets and more**
 
-* **Supported Engine:** Godot **4.7.2** *(other versions are not supported)*
+* **Supported Engine:** Godot **4.7.2 to 4.8.0** *(other versions are not supported)*
 * **Included Terrain System:** **Terrain3D** *(bundled under its own MIT License)*
 * **One-Click Setup:** Enable the plugin once to activate all editor tabs automatically
 * **Website / Download:** 
