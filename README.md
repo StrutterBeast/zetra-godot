@@ -199,7 +199,7 @@ This is an update on my new stance on how I see everything. Terms of service, us
 
 ================================================================================
 
-just to let you know if you use AI to generate actual images and code your asshole and the point of this tool was to basically be a way you don't use AI generated stuff or slop or attentive asset flips.
+just to let you know if you use AI to generate actual images and code your asshole and the point of this tool was to basically be a way you don't use AI generated stuff or al slop or slop or attentive asset flips and the whole point is to teach someone how to use tools not abuse it. not generated but learn through classes.
 <img width="1200" height="630" alt="image" src="https://github.com/user-attachments/assets/e1f6624c-7151-4342-8392-df3fc77a0d64" />
 
 
