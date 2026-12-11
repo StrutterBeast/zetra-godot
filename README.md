@@ -199,7 +199,7 @@ This is an update on my new stance on how I see everything. Terms of service, us
 
 ================================================================================
 
-just to let you know if you use AI to generate actual images and code your asshole and the point of this tool was to basically be a way you don't use AI generated stuff or al slop or slop or attentive asset flips and the whole point is to teach someone how to use tools not abuse it. not generated but learn through classes.
+just to let you know if you use AI to generate actual images and code your asshole and the point of this tool was to basically be a way you don't use AI generated stuff or al slop or slop or attentive asset flips and the whole point is to teach someone how to use tools not abuse it. not generated but learn through classes. I'm already creating an AI that allows you to research actual artists or learned from their classes plugged in with being able to pay for a class that teaches you everything that the artist records with a Zetta plugin format and it will disable the idea of using AI generated content and if you somehow use generated content please understand you violate my EULA and you will actively be sued.
 <img width="1200" height="630" alt="image" src="https://github.com/user-attachments/assets/e1f6624c-7151-4342-8392-df3fc77a0d64" />
 
 
