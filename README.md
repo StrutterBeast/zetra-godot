@@ -1,3 +1,5 @@
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/11b18b5a-d861-4701-94cc-f9d9d3fb5055" />
+
 # zetra-godot
 Welcome to Zetra! Your all-in-one plugin suite for Godot. Zetra seamlessly bridges your design workflow into the engine, helping you create stunning, smooth UI interfaces with absolute ease. Think of it as a cozy toolkit built to make your game look gorgeous without the stress. Let's create something beautiful together! 
 
