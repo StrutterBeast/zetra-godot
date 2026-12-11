@@ -222,7 +222,8 @@ This is an update on my new stance on how I see everything. Terms of service, us
 
 ================================================================================
 
-Community & README Statement
+### Community & README Statement
+
 ================================================================================
 This tool is built to empower creators to learn real skills rather than rely on AI-generated content or low-effort asset flips. Our goal is to help you master your craft through hands-on education, not shortcuts.
 
