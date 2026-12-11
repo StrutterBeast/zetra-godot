@@ -14,8 +14,10 @@ For a complete breakdown of the included editor tabs, avatar utilities, installa
 
 blecraft this is blunder.
 <img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/24362102-2502-420d-833f-a95fb1469193" />
-photocraft is your editor for Godot
-<img width="1393" height="888" alt="image" src="https://github.com/user-attachments/assets/fdd46458-a433-44ae-88f4-dbfd5a993553" />
+photocraft is your editor for Godot.
+<img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/8bb5b0a9-8e50-4223-a00a-d965a67ed0c0" />
+you can think of this as your 3D painter for textures which is paintercraft.
+<img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/1187217b-7668-4da0-819e-c3a015f9e1c5" />
 
 
 ================================================================================
