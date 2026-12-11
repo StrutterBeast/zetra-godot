@@ -1,11 +1,12 @@
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/11b18b5a-d861-4701-94cc-f9d9d3fb5055" />
 
-# zetra-godot
+### zetra-godot
 ================================================================================
 
 Welcome to Zetra! Your all-in-one plugin suite for Godot. Zetra seamlessly bridges your design workflow into the engine, helping you create stunning, smooth UI interfaces with absolute ease. Think of it as a cozy toolkit built to make your game look gorgeous without the stress. Let's create something beautiful together! 
 
-# Zetra Blue for Godot
+### Zetra Blue for Godot
+
 ================================================================================
 
 **An all-in-one Godot 4.7.2 to 4.8.0 plugin featuring avatar tools, a visual novel builder, and built-in editors for photos, vectors, video, documents, and spreadsheets and more**
@@ -20,6 +21,7 @@ For a complete breakdown of the included editor tabs, avatar utilities, installa
 ================================================================================
 
 ### Creative Philosophy & Inspirations
+
 ================================================================================
 
 Zetra is shaped by three core principles drawn from pioneers across interactive media and game development *(referenced strictly as creative inspiration, with no affiliation or endorsement)*:
@@ -57,7 +59,7 @@ dockcraft is in charge of your slideshows and is still being worked on.
 
 ================================================================================
 
-PROJECT PHILOSOPHY & FAQ
+### PROJECT PHILOSOPHY & FAQ
 
 ================================================================================
 
@@ -225,7 +227,8 @@ Accordingly, this platform prohibits the use of generative AI to produce images,
 
 ================================================================================
 
-Formal EULA / Terms of Service Clause
+### Formal EULA / Terms of Service Clause
+
 ================================================================================
 
 Prohibition of AI-Generated Content & Scope of Instructional AI
